@@ -1,0 +1,28 @@
+<!-- Task: User and Group Management
+
+Objective:
+Practice basic Linux user and group management using commands.
+
+Task Description
+Create a group named developers.
+Create a user named devuser.
+Set developers as the primary group of devuser.
+Create another group named project.
+Add devuser to the project group as a secondary group.
+Verify that the user belongs to the correct groups. -->
+
+
+# create group developers
+sudo groupadd developers
+
+# create user devuser with developers as primary group
+sudo useradd -g developers devuser
+
+# create another group
+sudo groupadd project
+
+# add devuser to project group
+sudo usermod -aG project devuser
+
+# verify user groups
+groups devuser

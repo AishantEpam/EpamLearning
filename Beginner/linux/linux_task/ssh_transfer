@@ -1,0 +1,24 @@
+<!-- Objective:
+Create a file containing "Hello World", establish an SSH connection between client and server, and transfer the file using SCP.
+Task Description
+
+On the client machine, create a file called hello.txt.
+Add the text "Hello World" inside the file.
+Use SSH to verify that you can connect to the server.
+Transfer the file hello.txt from the client to the server using SCP.
+Verify on the server that the file was successfully transferred. -->
+
+# create file with text
+echo "Hello World" > hello.txt
+
+# connect to server using SSH
+ssh username@server_ip
+
+# transfer file from client to server
+scp hello.txt username@server_ip:/home/username/
+
+# login again to verify file
+ssh username@server_ip
+
+# check file
+cat /home/username/hello.txt
