@@ -1,0 +1,91 @@
+## Difference Between Platform Engineer, DevOps Engineer, and SRE
+
+### Insight from Mentor
+
+My mentor explained that these three roles are closely related and often overlap, but their **main focus is different**.
+
+---
+
+## Platform Engineer
+
+### What They Do
+A **Platform Engineer** builds and maintains an **internal platform or infrastructure** that developers can use easily to build, deploy, and run applications.
+
+### Focus
+- Developer productivity
+- Internal tools and platforms
+- Self-service infrastructure
+
+### Example
+They might build a platform where developers can **deploy applications with a single command** without worrying about infrastructure.
+
+---
+
+## DevOps Engineer
+
+### What They Do
+A **DevOps Engineer** focuses on **automating the software development and deployment process** so that development and operations teams can work smoothly together.
+
+### Focus
+- CI/CD pipelines
+- Automation
+- Infrastructure as Code
+- Monitoring and deployment
+
+### Example
+They create **automated pipelines** that build, test, and deploy applications automatically when code is pushed.
+
+---
+
+## Site Reliability Engineer (SRE)
+
+### What They Do
+An **SRE ensures that systems remain reliable, scalable, and highly available** in production.
+
+### Focus
+- System reliability
+- Monitoring and alerting
+- Incident management
+- Performance and uptime
+
+### Example
+If a production service goes down, the **SRE investigates, fixes the issue, and improves the system to prevent it from happening again**.
+
+---
+
+## Simple Difference
+
+| Role | Main Goal |
+|-----|-----|
+| Platform Engineer | Build platforms/tools for developers |
+| DevOps Engineer | Automate development and deployment workflows |
+| SRE | Keep systems reliable and stable in production |
+
+### Key Takeaway
+- **Platform Engineering → focuses on developer platforms**
+- **DevOps → focuses on automation and workflow**
+- **SRE → focuses on reliability and uptime**
+
+## Who Resolves Conflicts in a Team
+
+### Insight from Mentor
+
+My mentor explained that **conflicts in code or workflow are usually resolved at different levels depending on where they occur**.
+
+### 1. Internal Team Conflicts
+If the conflict happens **within the same development team**, the team members usually resolve it themselves.
+
+- Most commonly this happens during **Git merge conflicts**.
+- Developers communicate and decide **which code changes should remain**.
+- The conflict is resolved directly in the **Git workflow (merge/rebase)**.
+
+### 2. Cross-Team Conflicts
+If the conflict involves **multiple teams or affects shared systems**, then it is usually handled by the **DevOps team**.
+
+- DevOps helps coordinate between teams.
+- They ensure the **CI/CD pipeline, deployments, and integrations remain stable**.
+- They may guide how the conflict should be resolved to avoid breaking the system.
+
+### Key Takeaway
+- **Single team conflict → resolved by the team using Git.**
+- **Multiple teams or system-level conflict → DevOps helps coordinate and resolve it.**
